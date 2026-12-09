@@ -2,22 +2,9 @@
 
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowDown, ArrowUpRight, Sparkles, Download, Cpu, User, ShieldCheck, GraduationCap, Briefcase } from "lucide-react";
-import dynamic from "next/dynamic";
-import SceneContainer from "@/components/3d/SceneContainer";
-
-// Dynamically import 3D Neural Core with SSR disabled
-const NeuralCoreScene = dynamic(() => import("@/components/3d/NeuralCoreScene"), {
-  ssr: false,
-  loading: () => (
-    <div className="w-full h-full min-h-[380px] flex items-center justify-center">
-      <div className="w-12 h-12 rounded-full border-2 border-cyber-acid border-t-transparent animate-spin" />
-    </div>
-  ),
-});
+import { ArrowDown, ArrowUpRight, Download, Cpu, User, ShieldCheck, GraduationCap } from "lucide-react";
 
 export default function HeroSection() {
-  const [viewMode, setViewMode] = useState<"3d" | "portrait">("3d");
   const [downloadingResume, setDownloadingResume] = useState(false);
 
   const handleResumeDownload = () => {
@@ -201,16 +188,20 @@ AI Engineering • AI-Driven Security • Machine Learning • Ethical Hacking �
               <ArrowUpRight className="w-4 h-4 text-cyber-cyan" />
             </a>
 
-            <button
-              type="button"
-              onClick={handleResumeDownload}
+            <a
+              href="/resume_new.png"
+              target="_blank"
+              rel="noopener noreferrer"
               data-cursor="RESUME"
-              suppressHydrationWarning
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white/[0.03] hover:bg-white/[0.08] border border-white/10 hover:border-white/20 text-gray-300 hover:text-white font-mono text-xs transition-colors"
             >
               <Download className="w-4 h-4 text-cyber-acid" />
-              <span>{downloadingResume ? "Generating..." : "Download Resume"}</span>
-            </button>
+              <span>View Resume</span>
+            </a>
+            {/* Inline preview of the resume image */}
+            <div className="mt-4 w-full max-w-2xl mx-auto">
+              <img src="/resume_new.png" alt="Resume" className="w-full h-auto rounded-lg shadow-lg" />
+            </div>
           </motion.div>
 
           {/* Micro Credentials Strip */}
@@ -235,58 +226,35 @@ AI Engineering • AI-Driven Security • Machine Learning • Ethical Hacking �
           </motion.div>
         </div>
 
-        {/* Right Column: 3D Neural Core Orb & Visualizer */}
+        {/* Right Column: Identity Hologram Visualizer */}
         <div className="lg:col-span-5 relative flex flex-col items-center justify-center">
-          {/* Mode Switcher Pills */}
-          <div className="absolute top-0 right-0 z-20 flex items-center gap-1.5 p-1 rounded-xl bg-[#0b1118]/80 border border-white/10 backdrop-blur-md">
-            <button
-              type="button"
-              onClick={() => setViewMode("3d")}
-              className={`px-3 py-1 rounded-lg font-mono text-xs flex items-center gap-1.5 transition-all ${
-                viewMode === "3d"
-                  ? "bg-cyber-acid text-black font-bold"
-                  : "text-gray-400 hover:text-white"
-              }`}
-            >
-              <Cpu className="w-3.5 h-3.5" />
-              <span>3D Neural Core</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => setViewMode("portrait")}
-              className={`px-3 py-1 rounded-lg font-mono text-xs flex items-center gap-1.5 transition-all ${
-                viewMode === "portrait"
-                  ? "bg-cyber-acid text-black font-bold"
-                  : "text-gray-400 hover:text-white"
-              }`}
-            >
-              <User className="w-3.5 h-3.5" />
-              <span>Identity</span>
-            </button>
+          {/* Identity Status Pill */}
+          <div className="absolute top-0 right-0 z-20 flex items-center gap-2 px-3 py-1.5 rounded-xl bg-[#0b1118]/80 border border-white/10 backdrop-blur-md">
+            <span className="w-2 h-2 rounded-full bg-cyber-acid animate-pulse" />
+            <User className="w-3.5 h-3.5 text-cyber-acid" />
+            <span className="font-mono text-xs font-semibold text-gray-200 tracking-wide">Identity</span>
           </div>
 
           {/* Display Container */}
           <div className="relative w-full aspect-square max-w-[460px] flex items-center justify-center">
-            {viewMode === "3d" ? (
-              <SceneContainer minHeight="min-h-[420px]" fallbackText="GENERATING NEURAL NETWORK...">
-                <NeuralCoreScene />
-              </SceneContainer>
-            ) : (
-              <motion.div
-                initial={{ opacity: 0, scale: 0.95 }}
-                animate={{ opacity: 1, scale: 1 }}
-                className="relative w-full h-full flex items-center justify-center p-4"
-              >
-                <div className="relative w-72 h-72 sm:w-80 sm:h-80 rounded-full p-2 border-2 border-cyber-cyan/40 bg-gradient-to-br from-cyber-cyan/20 to-cyber-acid/20 shadow-[0_0_50px_rgba(0,242,254,0.3)] flex items-center justify-center overflow-hidden group">
-                  <img
-                    src="/nareshkumar-portrait.png"
-                    alt="Nareshkumar A - AI Engineer"
-                    className="w-full h-full object-cover rounded-full filter contrast-110 group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 rounded-full border border-cyber-acid/40 pointer-events-none" />
-                </div>
-              </motion.div>
-            )}
+            {/* Ambient Background Glow */}
+            <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-cyber-cyan/15 via-transparent to-cyber-acid/15 blur-2xl pointer-events-none" />
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.7 }}
+              className="relative w-full h-full flex items-center justify-center p-4"
+            >
+              <div className="relative w-72 h-72 sm:w-80 sm:h-80 rounded-full p-2 border-2 border-cyber-cyan/40 bg-gradient-to-br from-cyber-cyan/20 to-cyber-acid/20 shadow-[0_0_50px_rgba(0,242,254,0.3)] flex items-center justify-center overflow-hidden group">
+                <img
+                  src="/nareshkumar-portrait.png"
+                  alt="Nareshkumar A - AI Engineer"
+                  className="w-full h-full object-cover rounded-full filter contrast-110 group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 rounded-full border border-cyber-acid/40 pointer-events-none" />
+              </div>
+            </motion.div>
 
             {/* Floating Futuristic HUD Tags */}
             <div className="absolute top-12 left-0 sm:-left-4 px-3 py-1.5 rounded-lg bg-[#080d14]/90 border border-cyber-cyan/40 backdrop-blur-md font-mono text-[10px] tracking-wider text-cyber-cyan shadow-[0_0_15px_rgba(0,242,254,0.2)] pointer-events-none">

@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="en" class="dark scroll-smooth">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nareshkumar A | AI Engineering &amp; AI-Driven Security</title>
-  <meta name="description" content="Portfolio of Nareshkumar A — B.Tech Artificial Intelligence & Data Science student at Kathir College of Engineering, Coimbatore. Exploring Generative AI, ML, RAG, AI Agents, and Cybersecurity." />
+  <meta name="description"
+    content="Portfolio of Nareshkumar A — B.Tech Artificial Intelligence & Data Science student at Kathir College of Engineering, Coimbatore. Exploring Generative AI, ML, RAG, AI Agents, and Cybersecurity." />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -99,13 +103,16 @@
     ::-webkit-scrollbar {
       width: 6px;
     }
+
     ::-webkit-scrollbar-track {
       background: #05070a;
     }
+
     ::-webkit-scrollbar-thumb {
       background: #1e293b;
       border-radius: 9999px;
     }
+
     ::-webkit-scrollbar-thumb:hover {
       background: #d1ff56;
     }
@@ -139,6 +146,7 @@
       backdrop-filter: blur(16px);
       border: 1px solid rgba(255, 255, 255, 0.08);
     }
+
     .glass-panel-glow {
       background: rgba(9, 14, 21, 0.85);
       backdrop-filter: blur(20px);
@@ -149,6 +157,7 @@
     .text-glow-acid {
       text-shadow: 0 0 20px rgba(209, 255, 86, 0.5);
     }
+
     .text-glow-cyan {
       text-shadow: 0 0 20px rgba(0, 242, 254, 0.5);
     }
@@ -158,39 +167,68 @@
       perspective: 1000px;
       transform-style: preserve-3d;
     }
+
     .portrait-card {
       transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.3s ease;
       transform-style: preserve-3d;
     }
+
     .portrait-card:hover {
       box-shadow: 0 25px 60px rgba(0, 242, 254, 0.15), 0 0 40px rgba(209, 255, 86, 0.1);
     }
+
     .portrait-image-mask {
-      mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 82%, rgba(0,0,0,0) 100%);
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 82%, rgba(0, 0, 0, 0) 100%);
     }
 
     /* Animations */
     @keyframes pulse-ring {
-      0% { transform: scale(0.95); opacity: 0.8; }
-      50% { transform: scale(1.15); opacity: 0; }
-      100% { transform: scale(0.95); opacity: 0; }
+      0% {
+        transform: scale(0.95);
+        opacity: 0.8;
+      }
+
+      50% {
+        transform: scale(1.15);
+        opacity: 0;
+      }
+
+      100% {
+        transform: scale(0.95);
+        opacity: 0;
+      }
     }
+
     .pulse-ring-anim {
       animation: pulse-ring 2.5s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
     }
 
     @keyframes badge-float {
-      0%, 100% { transform: translateY(0) rotate(-1deg); }
-      50% { transform: translateY(-7px) rotate(1deg); }
+
+      0%,
+      100% {
+        transform: translateY(0) rotate(-1deg);
+      }
+
+      50% {
+        transform: translateY(-7px) rotate(1deg);
+      }
     }
+
     .plant-badge-anim {
       animation: badge-float 3.8s ease-in-out infinite;
     }
 
     @keyframes shimmer-move {
-      0% { background-position: 200% 0; }
-      100% { background-position: -200% 0; }
+      0% {
+        background-position: 200% 0;
+      }
+
+      100% {
+        background-position: -200% 0;
+      }
     }
+
     .shimmer-text {
       background: linear-gradient(90deg, #f3f6f8 0%, #00f2fe 30%, #d1ff56 70%, #f3f6f8 100%);
       background-size: 200% auto;
@@ -212,9 +250,21 @@
       transform: translate(-50%, -50%);
       animation: ripple-pop 0.6s ease-out forwards;
     }
+
     @keyframes ripple-pop {
-      0% { width: 10px; height: 10px; opacity: 1; box-shadow: 0 0 10px #d1ff56; }
-      100% { width: 90px; height: 90px; opacity: 0; box-shadow: 0 0 25px rgba(209,255,86,0); }
+      0% {
+        width: 10px;
+        height: 10px;
+        opacity: 1;
+        box-shadow: 0 0 10px #d1ff56;
+      }
+
+      100% {
+        width: 90px;
+        height: 90px;
+        opacity: 0;
+        box-shadow: 0 0 25px rgba(209, 255, 86, 0);
+      }
     }
 
     /* Custom Cursor */
@@ -231,6 +281,7 @@
       transform: translate(-50%, -50%);
       transition: width 0.2s, height 0.2s, background-color 0.2s;
     }
+
     #custom-cursor-ring {
       position: fixed;
       top: 0;
@@ -244,12 +295,19 @@
       transform: translate(-50%, -50%);
       transition: transform 0.08s ease-out, width 0.2s, height 0.2s, border-color 0.2s;
     }
+
     @media (max-width: 768px) {
-      #custom-cursor-dot, #custom-cursor-ring { display: none !important; }
+
+      #custom-cursor-dot,
+      #custom-cursor-ring {
+        display: none !important;
+      }
     }
   </style>
 </head>
-<body class="relative min-h-screen bg-[#05070a] text-[#f3f6f8] font-sans antialiased selection:bg-[#d1ff56] selection:text-black">
+
+<body
+  class="relative min-h-screen bg-[#05070a] text-[#f3f6f8] font-sans antialiased selection:bg-[#d1ff56] selection:text-black">
 
   <!-- Visual Background Overlays -->
   <div class="grain" aria-hidden="true"></div>
@@ -260,13 +318,17 @@
   <div id="custom-cursor-ring"></div>
 
   <!-- NAVIGATION BAR -->
-  <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-4 sm:px-6 lg:px-8 pt-4 pb-2" id="navbar">
-    <nav class="max-w-7xl mx-auto flex items-center justify-between px-6 py-3.5 rounded-2xl border border-white/10 bg-[#090e15]/80 backdrop-blur-xl shadow-2xl transition-all duration-300">
+  <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-4 sm:px-6 lg:px-8 pt-4 pb-2"
+    id="navbar">
+    <nav
+      class="max-w-7xl mx-auto flex items-center justify-between px-6 py-3.5 rounded-2xl border border-white/10 bg-[#090e15]/80 backdrop-blur-xl shadow-2xl transition-all duration-300">
       <!-- Logo -->
       <a href="#home" class="flex items-center gap-3 group">
-        <div class="relative w-9 h-9 rounded-xl bg-gradient-to-br from-cyber-acid to-cyber-cyan p-[1px] shadow-lg shadow-cyber-cyan/20">
+        <div
+          class="relative w-9 h-9 rounded-xl bg-gradient-to-br from-cyber-acid to-cyber-cyan p-[1px] shadow-lg shadow-cyber-cyan/20">
           <div class="w-full h-full bg-[#080c10] rounded-[11px] flex items-center justify-center">
-            <span class="font-mono text-sm font-black text-cyber-acid group-hover:text-cyber-cyan transition-colors">NK</span>
+            <span
+              class="font-mono text-sm font-black text-cyber-acid group-hover:text-cyber-cyan transition-colors">NK</span>
           </div>
         </div>
         <div class="flex flex-col">
@@ -280,40 +342,77 @@
 
       <!-- Desktop Nav Items -->
       <div class="hidden md:flex items-center gap-1 lg:gap-2">
-        <a href="#home" data-nav="home" class="nav-link px-3.5 py-1.5 rounded-lg font-mono text-xs text-gray-300 hover:text-cyber-cyan hover:bg-white/5 transition-all">01 // Home</a>
-        <a href="#about" data-nav="about" class="nav-link px-3.5 py-1.5 rounded-lg font-mono text-xs text-gray-300 hover:text-cyber-cyan hover:bg-white/5 transition-all">02 // About</a>
-        <a href="#skills" data-nav="skills" class="nav-link px-3.5 py-1.5 rounded-lg font-mono text-xs text-gray-300 hover:text-cyber-cyan hover:bg-white/5 transition-all">03 // Skills</a>
-        <a href="#projects" data-nav="projects" class="nav-link px-3.5 py-1.5 rounded-lg font-mono text-xs text-gray-300 hover:text-cyber-cyan hover:bg-white/5 transition-all">04 // Projects</a>
-        <a href="#leadership" data-nav="leadership" class="nav-link px-3.5 py-1.5 rounded-lg font-mono text-xs text-gray-300 hover:text-cyber-cyan hover:bg-white/5 transition-all">05 // Leadership</a>
-        <a href="#terminal" data-nav="terminal" class="nav-link px-3.5 py-1.5 rounded-lg font-mono text-xs text-gray-300 hover:text-cyber-cyan hover:bg-white/5 transition-all">06 // Terminal</a>
-        <a href="#contact" data-nav="contact" class="nav-link px-3.5 py-1.5 rounded-lg font-mono text-xs text-gray-300 hover:text-cyber-cyan hover:bg-white/5 transition-all">07 // Contact</a>
+        <a href="#home" data-nav="home"
+          class="nav-link px-3.5 py-1.5 rounded-lg font-mono text-xs text-gray-300 hover:text-cyber-cyan hover:bg-white/5 transition-all">01
+          // Home</a>
+        <a href="#about" data-nav="about"
+          class="nav-link px-3.5 py-1.5 rounded-lg font-mono text-xs text-gray-300 hover:text-cyber-cyan hover:bg-white/5 transition-all">02
+          // About</a>
+        <a href="#skills" data-nav="skills"
+          class="nav-link px-3.5 py-1.5 rounded-lg font-mono text-xs text-gray-300 hover:text-cyber-cyan hover:bg-white/5 transition-all">03
+          // Skills</a>
+        <a href="#projects" data-nav="projects"
+          class="nav-link px-3.5 py-1.5 rounded-lg font-mono text-xs text-gray-300 hover:text-cyber-cyan hover:bg-white/5 transition-all">04
+          // Projects</a>
+        <a href="#leadership" data-nav="leadership"
+          class="nav-link px-3.5 py-1.5 rounded-lg font-mono text-xs text-gray-300 hover:text-cyber-cyan hover:bg-white/5 transition-all">05
+          // Leadership</a>
+        <a href="#terminal" data-nav="terminal"
+          class="nav-link px-3.5 py-1.5 rounded-lg font-mono text-xs text-gray-300 hover:text-cyber-cyan hover:bg-white/5 transition-all">06
+          // Terminal</a>
+        <a href="#contact" data-nav="contact"
+          class="nav-link px-3.5 py-1.5 rounded-lg font-mono text-xs text-gray-300 hover:text-cyber-cyan hover:bg-white/5 transition-all">07
+          // Contact</a>
       </div>
 
       <!-- Action Button -->
       <div class="hidden md:flex items-center gap-3">
-        <a href="#contact" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-cyber-acid to-cyber-cyan text-black font-mono text-xs font-bold tracking-wider hover:opacity-95 hover:shadow-lg hover:shadow-cyber-acid/25 transition-all transform hover:-translate-y-0.5 active:translate-y-0">
+        <a href="#contact"
+          class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-cyber-acid to-cyber-cyan text-black font-mono text-xs font-bold tracking-wider hover:opacity-95 hover:shadow-lg hover:shadow-cyber-acid/25 transition-all transform hover:-translate-y-0.5 active:translate-y-0">
           <span>INITIALIZE</span>
-          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M7 17L17 7M17 7H7M17 7V17" />
+          </svg>
         </a>
       </div>
 
       <!-- Mobile Menu Hamburger -->
-      <button id="mobile-menu-toggle" aria-label="Toggle menu" class="md:hidden p-2 rounded-lg text-gray-400 hover:text-white hover:bg-white/5 transition-colors">
-        <svg id="hamburger-icon" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg>
-        <svg id="close-icon" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      <button id="mobile-menu-toggle" aria-label="Toggle menu"
+        class="md:hidden p-2 rounded-lg text-gray-400 hover:text-white hover:bg-white/5 transition-colors">
+        <svg id="hamburger-icon" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+        </svg>
+        <svg id="close-icon" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
       </button>
     </nav>
 
     <!-- Mobile Drawer Menu -->
-    <div id="mobile-drawer" class="hidden md:hidden mt-2 p-5 rounded-2xl border border-white/10 bg-[#090e15]/95 backdrop-blur-2xl shadow-2xl flex flex-col gap-3">
-      <a href="#home" class="mobile-nav-link text-sm font-mono py-2 text-gray-300 hover:text-cyber-acid border-b border-white/5">01 // Home</a>
-      <a href="#about" class="mobile-nav-link text-sm font-mono py-2 text-gray-300 hover:text-cyber-acid border-b border-white/5">02 // About</a>
-      <a href="#skills" class="mobile-nav-link text-sm font-mono py-2 text-gray-300 hover:text-cyber-acid border-b border-white/5">03 // Skills</a>
-      <a href="#projects" class="mobile-nav-link text-sm font-mono py-2 text-gray-300 hover:text-cyber-acid border-b border-white/5">04 // Projects</a>
-      <a href="#leadership" class="mobile-nav-link text-sm font-mono py-2 text-gray-300 hover:text-cyber-acid border-b border-white/5">05 // Leadership</a>
-      <a href="#terminal" class="mobile-nav-link text-sm font-mono py-2 text-gray-300 hover:text-cyber-acid border-b border-white/5">06 // Terminal</a>
-      <a href="#contact" class="mobile-nav-link text-sm font-mono py-2 text-gray-300 hover:text-cyber-acid">07 // Contact</a>
-      <a href="#contact" class="mt-2 text-center py-2.5 rounded-xl bg-cyber-acid text-black font-mono text-xs font-bold">LET'S TALK ↗</a>
+    <div id="mobile-drawer"
+      class="hidden md:hidden mt-2 p-5 rounded-2xl border border-white/10 bg-[#090e15]/95 backdrop-blur-2xl shadow-2xl flex flex-col gap-3">
+      <a href="#home"
+        class="mobile-nav-link text-sm font-mono py-2 text-gray-300 hover:text-cyber-acid border-b border-white/5">01 //
+        Home</a>
+      <a href="#about"
+        class="mobile-nav-link text-sm font-mono py-2 text-gray-300 hover:text-cyber-acid border-b border-white/5">02 //
+        About</a>
+      <a href="#skills"
+        class="mobile-nav-link text-sm font-mono py-2 text-gray-300 hover:text-cyber-acid border-b border-white/5">03 //
+        Skills</a>
+      <a href="#projects"
+        class="mobile-nav-link text-sm font-mono py-2 text-gray-300 hover:text-cyber-acid border-b border-white/5">04 //
+        Projects</a>
+      <a href="#leadership"
+        class="mobile-nav-link text-sm font-mono py-2 text-gray-300 hover:text-cyber-acid border-b border-white/5">05 //
+        Leadership</a>
+      <a href="#terminal"
+        class="mobile-nav-link text-sm font-mono py-2 text-gray-300 hover:text-cyber-acid border-b border-white/5">06 //
+        Terminal</a>
+      <a href="#contact" class="mobile-nav-link text-sm font-mono py-2 text-gray-300 hover:text-cyber-acid">07 //
+        Contact</a>
+      <a href="#contact"
+        class="mt-2 text-center py-2.5 rounded-xl bg-cyber-acid text-black font-mono text-xs font-bold">LET'S TALK ↗</a>
     </div>
   </header>
 
@@ -321,22 +420,30 @@
   <main class="relative z-10 pt-20">
 
     <!-- 01: HERO SECTION -->
-    <section id="home" class="relative min-h-[92vh] flex items-center justify-center pt-16 pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
+    <section id="home"
+      class="relative min-h-[92vh] flex items-center justify-center pt-16 pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
       <!-- Glow Orbs -->
-      <div class="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 w-96 h-96 rounded-full bg-cyber-cyan/10 blur-[130px] pointer-events-none"></div>
-      <div class="absolute bottom-1/4 right-1/4 w-96 h-96 rounded-full bg-cyber-acid/10 blur-[140px] pointer-events-none"></div>
+      <div
+        class="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 w-96 h-96 rounded-full bg-cyber-cyan/10 blur-[130px] pointer-events-none">
+      </div>
+      <div
+        class="absolute bottom-1/4 right-1/4 w-96 h-96 rounded-full bg-cyber-acid/10 blur-[140px] pointer-events-none">
+      </div>
 
       <div class="relative w-full max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         <!-- Left: Copy & Call To Action -->
         <div class="lg:col-span-7 flex flex-col items-start text-left">
           <!-- Status Badge -->
-          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-cyber-acid/30 bg-cyber-acid/5 text-cyber-acid text-xs font-mono mb-6 backdrop-blur-md">
+          <div
+            class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-cyber-acid/30 bg-cyber-acid/5 text-cyber-acid text-xs font-mono mb-6 backdrop-blur-md">
             <span class="w-2 h-2 rounded-full bg-cyber-acid animate-ping"></span>
-            <span class="font-semibold tracking-wider uppercase">B.TECH AI &amp; DATA SCIENCE // KATHIR COLLEGE OF ENGINEERING</span>
+            <span class="font-semibold tracking-wider uppercase">B.TECH AI &amp; DATA SCIENCE // KATHIR COLLEGE OF
+              ENGINEERING</span>
           </div>
 
           <!-- Main Heading -->
-          <h1 class="text-5xl sm:text-7xl lg:text-8xl font-black tracking-tight text-white uppercase leading-[0.92] mb-6">
+          <h1
+            class="text-5xl sm:text-7xl lg:text-8xl font-black tracking-tight text-white uppercase leading-[0.92] mb-6">
             NARESH<br />
             <span class="shimmer-text">KUMAR A</span>
           </h1>
@@ -351,18 +458,27 @@
 
           <!-- Bio Pitch -->
           <p class="text-gray-300 text-base sm:text-lg max-w-xl leading-relaxed mb-8">
-            AI &amp; Data Science student passionate about <strong class="text-white font-semibold">modern AI and Innovation</strong>. Exploring <span class="text-cyber-acid font-medium">Generative AI, ML, RAG, AI Agents</span>, and <span class="text-cyber-cyan font-medium">Cybersecurity</span> to build intelligent solutions for real-world challenges.
+            AI &amp; Data Science student passionate about <strong class="text-white font-semibold">modern AI and
+              Innovation</strong>. Exploring <span class="text-cyber-acid font-medium">Generative AI, ML, RAG, AI
+              Agents</span>, and <span class="text-cyber-cyan font-medium">Cybersecurity</span> to build intelligent
+            solutions for real-world challenges.
           </p>
 
           <!-- Primary CTAs -->
           <div class="flex flex-wrap items-center gap-4 mb-6">
-            <a href="#projects" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-cyber-acid text-black font-mono text-xs sm:text-sm font-black tracking-wider uppercase shadow-lg shadow-cyber-acid/20 hover:bg-[#e2ff85] hover:scale-[1.02] active:scale-[0.98] transition-all">
+            <a href="#projects"
+              class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-cyber-acid text-black font-mono text-xs sm:text-sm font-black tracking-wider uppercase shadow-lg shadow-cyber-acid/20 hover:bg-[#e2ff85] hover:scale-[1.02] active:scale-[0.98] transition-all">
               <span>EXPLORE SELECTED WORK</span>
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+              </svg>
             </a>
 
-            <button id="download-resume-btn" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl border border-white/15 bg-white/5 text-white font-mono text-xs sm:text-sm font-bold tracking-wider hover:border-cyber-cyan hover:text-cyber-cyan hover:bg-cyber-cyan/5 transition-all">
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            <button id="download-resume-btn"
+              class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl border border-white/15 bg-white/5 text-white font-mono text-xs sm:text-sm font-bold tracking-wider hover:border-cyber-cyan hover:text-cyber-cyan hover:bg-cyber-cyan/5 transition-all">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" />
+              </svg>
               <span id="resume-btn-text">DOWNLOAD RESUME</span>
             </button>
           </div>
@@ -386,37 +502,50 @@
 
         <!-- Right: 3D Interactive Portrait & Cyber Card -->
         <div class="lg:col-span-5 flex justify-center items-center portrait-stage">
-          <div class="relative portrait-card w-full max-w-[420px] aspect-[4/5] rounded-3xl border border-white/15 bg-gradient-to-b from-[#111823] via-[#090e15] to-[#05070a] p-3 shadow-2xl" id="hero-portrait-card">
+          <div
+            class="relative portrait-card w-full max-w-[420px] aspect-[4/5] rounded-3xl border border-white/15 bg-gradient-to-b from-[#111823] via-[#090e15] to-[#05070a] p-3 shadow-2xl"
+            id="hero-portrait-card">
             <!-- Glowing disc behind -->
-            <div class="absolute inset-4 rounded-2xl bg-gradient-to-tr from-cyber-cyan/20 to-cyber-acid/20 blur-2xl -z-10"></div>
+            <div
+              class="absolute inset-4 rounded-2xl bg-gradient-to-tr from-cyber-cyan/20 to-cyber-acid/20 blur-2xl -z-10">
+            </div>
 
             <!-- Portrait Frame -->
-            <div class="relative w-full h-full rounded-2xl overflow-hidden border border-white/10 bg-[#070b10] flex items-end justify-center">
-              <img src="nareshkumar-portrait.png" alt="Nareshkumar A — AI Engineer & Web Designer" class="w-full h-full object-cover object-top portrait-image-mask grayscale-[0.15] hover:grayscale-0 transition-all duration-700" onerror="this.onerror=null; this.src='public/nareshkumar-portrait.png';" />
+            <div
+              class="relative w-full h-full rounded-2xl overflow-hidden border border-white/10 bg-[#070b10] flex items-end justify-center">
+              <img src="nareshkumar-portrait.png" alt="Nareshkumar A — AI Engineer & Web Designer"
+                class="w-full h-full object-cover object-top portrait-image-mask grayscale-[0.15] hover:grayscale-0 transition-all duration-700"
+                onerror="this.onerror=null; this.src='public/nareshkumar-portrait.png';" />
 
               <!-- Overlay Vignette -->
-              <div class="absolute inset-0 bg-gradient-to-t from-[#05070a] via-transparent to-transparent pointer-events-none"></div>
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-[#05070a] via-transparent to-transparent pointer-events-none">
+              </div>
 
               <!-- Top Left Badge -->
-              <div class="absolute top-4 left-4 px-3 py-1.5 rounded-lg bg-black/60 border border-white/15 backdrop-blur-md font-mono text-[10px] tracking-wider text-gray-300">
+              <div
+                class="absolute top-4 left-4 px-3 py-1.5 rounded-lg bg-black/60 border border-white/15 backdrop-blur-md font-mono text-[10px] tracking-wider text-gray-300">
                 AI ENGINEER // ML ARCHITECT
               </div>
 
               <!-- Top Right Badge -->
-              <div class="absolute top-4 right-4 flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-cyber-acid/10 border border-cyber-acid/30 backdrop-blur-md font-mono text-[10px] tracking-wider text-cyber-acid">
+              <div
+                class="absolute top-4 right-4 flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-cyber-acid/10 border border-cyber-acid/30 backdrop-blur-md font-mono text-[10px] tracking-wider text-cyber-acid">
                 <span class="w-1.5 h-1.5 rounded-full bg-cyber-acid"></span>
                 <span>DEPLOYED</span>
               </div>
 
               <!-- Bottom Floating Growth Badge -->
-              <div class="absolute bottom-5 right-5 plant-badge-anim flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#090e15]/90 border border-cyber-acid/40 text-cyber-acid font-mono text-xs shadow-xl backdrop-blur-md">
+              <div
+                class="absolute bottom-5 right-5 plant-badge-anim flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#090e15]/90 border border-cyber-acid/40 text-cyber-acid font-mono text-xs shadow-xl backdrop-blur-md">
                 <span class="text-sm">🌱</span>
                 <span class="font-bold tracking-widest">GROW MODE</span>
               </div>
 
               <!-- Bottom Left Tag -->
               <div class="absolute bottom-5 left-5 font-mono text-[10px] text-gray-400 tracking-wider">
-                <span class="text-white font-bold">BUILD</span> • <span class="text-cyber-cyan font-bold">TRAIN</span> • <span class="text-cyber-acid font-bold">DEPLOY</span>
+                <span class="text-white font-bold">BUILD</span> • <span class="text-cyber-cyan font-bold">TRAIN</span> •
+                <span class="text-cyber-acid font-bold">DEPLOY</span>
               </div>
             </div>
           </div>
@@ -437,35 +566,47 @@
             WHO I <br />
             <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyber-acid to-cyber-cyan">AM?</span>
           </h2>
-          <p class="font-mono text-xs text-gray-400 mt-4 tracking-wider uppercase">ENGINEERING PRACTICAL INTELLIGENCE WITH HUMAN EMPATHY</p>
+          <p class="font-mono text-xs text-gray-400 mt-4 tracking-wider uppercase">ENGINEERING PRACTICAL INTELLIGENCE
+            WITH HUMAN EMPATHY</p>
         </div>
 
         <div class="lg:col-span-7 flex flex-col gap-6 text-gray-300 text-base sm:text-lg leading-relaxed">
           <p>
-            I am <strong class="text-white font-semibold">Nareshkumar A</strong>, an AI &amp; Data Science student at Kathir College of Engineering, passionate about modern AI, innovation, and practical problem solving.
+            I am <strong class="text-white font-semibold">Nareshkumar A</strong>, an AI &amp; Data Science student at
+            Kathir College of Engineering, passionate about modern AI, innovation, and practical problem solving.
           </p>
           <p>
-            Exploring <span class="text-cyber-acid font-medium">Generative AI, ML, RAG, AI Agents</span>, and <span class="text-cyber-cyan font-medium">Cybersecurity</span> to build intelligent solutions for real-world challenges. From developing high-precision machine learning classifiers for phishing detection to building bilingual voice assistants with Gemini API and solo RAG academic assistants.
+            Exploring <span class="text-cyber-acid font-medium">Generative AI, ML, RAG, AI Agents</span>, and <span
+              class="text-cyber-cyan font-medium">Cybersecurity</span> to build intelligent solutions for real-world
+            challenges. From developing high-precision machine learning classifiers for phishing detection to building
+            bilingual voice assistants with Gemini API and solo RAG academic assistants.
           </p>
           <!-- Education Card -->
           <div class="p-4 rounded-2xl bg-white/[0.03] border border-cyber-cyan/30 mt-2">
             <div class="flex items-center justify-between font-mono text-xs text-cyber-acid font-bold mb-1">
               <span>EDUCATION // 2024–2028 (ONGOING)</span>
-              <span class="px-2 py-0.5 rounded bg-cyber-acid/10 border border-cyber-acid/30 text-cyber-acid">CGPA: 8.09</span>
+              <span class="px-2 py-0.5 rounded bg-cyber-acid/10 border border-cyber-acid/30 text-cyber-acid">CGPA:
+                8.09</span>
             </div>
             <h4 class="text-white font-bold text-base">Kathir College of Engineering</h4>
             <p class="font-mono text-xs text-cyber-cyan">B.Tech – Artificial Intelligence and Data Science</p>
-            <p class="text-xs text-gray-400 mt-1">Coimbatore, Tamil Nadu • 4 semesters completed • Active in hackathons, technical events, and project-based learning.</p>
+            <p class="text-xs text-gray-400 mt-1">Coimbatore, Tamil Nadu • 4 semesters completed • Active in hackathons,
+              technical events, and project-based learning.</p>
           </div>
           <!-- Areas of Interest -->
           <div class="pt-2">
-            <span class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block mb-2">// AREAS OF INTEREST</span>
+            <span class="font-mono text-[10px] text-gray-400 uppercase tracking-wider block mb-2">// AREAS OF
+              INTEREST</span>
             <div class="flex flex-wrap gap-1.5 font-mono text-xs">
               <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-gray-300">AI Engineering</span>
-              <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-gray-300">AI-Driven Security</span>
-              <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-gray-300">Machine Learning</span>
-              <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-gray-300">Ethical Hacking</span>
-              <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-gray-300">AI Application Development</span>
+              <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-gray-300">AI-Driven
+                Security</span>
+              <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-gray-300">Machine
+                Learning</span>
+              <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-gray-300">Ethical
+                Hacking</span>
+              <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-gray-300">AI Application
+                Development</span>
               <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-gray-300">AI Automation</span>
             </div>
           </div>
@@ -476,42 +617,51 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         <!-- Pillar 1 -->
         <div class="glass-panel p-6 rounded-2xl border border-white/10 hover:border-cyber-acid/50 transition-all group">
-          <div class="w-12 h-12 rounded-xl bg-cyber-acid/10 border border-cyber-acid/30 flex items-center justify-center text-cyber-acid text-xl mb-4 group-hover:scale-110 transition-transform">
+          <div
+            class="w-12 h-12 rounded-xl bg-cyber-acid/10 border border-cyber-acid/30 flex items-center justify-center text-cyber-acid text-xl mb-4 group-hover:scale-110 transition-transform">
             🧠
           </div>
           <div class="font-mono text-[10px] text-cyber-acid tracking-widest uppercase mb-1">INTELLIGENCE</div>
           <h3 class="text-xl font-bold text-white mb-2">AI Engineer</h3>
-          <p class="text-gray-400 text-sm leading-relaxed">Architecting statistical ML classifiers, deep computer vision pipelines, and production RAG systems.</p>
+          <p class="text-gray-400 text-sm leading-relaxed">Architecting statistical ML classifiers, deep computer vision
+            pipelines, and production RAG systems.</p>
         </div>
 
         <!-- Pillar 2 -->
         <div class="glass-panel p-6 rounded-2xl border border-white/10 hover:border-cyber-cyan/50 transition-all group">
-          <div class="w-12 h-12 rounded-xl bg-cyber-cyan/10 border border-cyber-cyan/30 flex items-center justify-center text-cyber-cyan text-xl mb-4 group-hover:scale-110 transition-transform">
+          <div
+            class="w-12 h-12 rounded-xl bg-cyber-cyan/10 border border-cyber-cyan/30 flex items-center justify-center text-cyber-cyan text-xl mb-4 group-hover:scale-110 transition-transform">
             💻
           </div>
           <div class="font-mono text-[10px] text-cyber-cyan tracking-widest uppercase mb-1">INTERFACE</div>
           <h3 class="text-xl font-bold text-white mb-2">Web Designer</h3>
-          <p class="text-gray-400 text-sm leading-relaxed">Crafting modern, reactive, accessible web interfaces that turn complex algorithms into frictionless UX.</p>
+          <p class="text-gray-400 text-sm leading-relaxed">Crafting modern, reactive, accessible web interfaces that
+            turn complex algorithms into frictionless UX.</p>
         </div>
 
         <!-- Pillar 3 -->
         <div class="glass-panel p-6 rounded-2xl border border-white/10 hover:border-cyber-blue/50 transition-all group">
-          <div class="w-12 h-12 rounded-xl bg-cyber-blue/10 border border-cyber-blue/30 flex items-center justify-center text-cyber-blue text-xl mb-4 group-hover:scale-110 transition-transform">
+          <div
+            class="w-12 h-12 rounded-xl bg-cyber-blue/10 border border-cyber-blue/30 flex items-center justify-center text-cyber-blue text-xl mb-4 group-hover:scale-110 transition-transform">
             ⚡
           </div>
           <div class="font-mono text-[10px] text-cyber-blue tracking-widest uppercase mb-1">LOGIC</div>
           <h3 class="text-xl font-bold text-white mb-2">Problem Solver</h3>
-          <p class="text-gray-400 text-sm leading-relaxed">Deconstructing ambiguous technical bottlenecks into modular, testable, and scalable software solutions.</p>
+          <p class="text-gray-400 text-sm leading-relaxed">Deconstructing ambiguous technical bottlenecks into modular,
+            testable, and scalable software solutions.</p>
         </div>
 
         <!-- Pillar 4 -->
-        <div class="glass-panel p-6 rounded-2xl border border-white/10 hover:border-cyber-purple/50 transition-all group">
-          <div class="w-12 h-12 rounded-xl bg-cyber-purple/10 border border-cyber-purple/30 flex items-center justify-center text-cyber-purple text-xl mb-4 group-hover:scale-110 transition-transform">
+        <div
+          class="glass-panel p-6 rounded-2xl border border-white/10 hover:border-cyber-purple/50 transition-all group">
+          <div
+            class="w-12 h-12 rounded-xl bg-cyber-purple/10 border border-cyber-purple/30 flex items-center justify-center text-cyber-purple text-xl mb-4 group-hover:scale-110 transition-transform">
             👑
           </div>
           <div class="font-mono text-[10px] text-cyber-purple tracking-widest uppercase mb-1">LEADERSHIP</div>
           <h3 class="text-xl font-bold text-white mb-2">Team Leader</h3>
-          <p class="text-gray-400 text-sm leading-relaxed">Guiding high-velocity teams through hackathons and university departmental engineering initiatives.</p>
+          <p class="text-gray-400 text-sm leading-relaxed">Guiding high-velocity teams through hackathons and university
+            departmental engineering initiatives.</p>
         </div>
       </div>
     </section>
@@ -519,7 +669,8 @@
     <!-- 03: CAPABILITIES & SKILLS SECTION -->
     <section id="skills" class="relative py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto z-10 border-t border-white/10">
       <div class="flex items-center gap-3 mb-4">
-        <span class="font-mono text-xs text-cyber-acid font-bold tracking-widest uppercase">03 // CAPABILITY MATRIX</span>
+        <span class="font-mono text-xs text-cyber-acid font-bold tracking-widest uppercase">03 // CAPABILITY
+          MATRIX</span>
         <div class="h-[1px] w-24 bg-gradient-to-r from-cyber-acid/40 to-transparent"></div>
       </div>
 
@@ -527,7 +678,8 @@
         <div>
           <h2 class="text-4xl sm:text-6xl font-black tracking-tight text-white uppercase leading-[0.95]">
             TECHNICAL <br />
-            <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyber-cyan to-cyber-acid">CAPABILITIES.</span>
+            <span
+              class="text-transparent bg-clip-text bg-gradient-to-r from-cyber-cyan to-cyber-acid">CAPABILITIES.</span>
           </h2>
         </div>
         <p class="text-gray-400 text-sm max-w-md font-mono">
@@ -538,11 +690,14 @@
       <!-- Skills Cards Grid -->
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
         <!-- 01: AI / ML Core -->
-        <div class="glass-panel p-8 rounded-3xl border border-white/10 hover:border-cyber-acid/40 transition-all flex flex-col justify-between">
+        <div
+          class="glass-panel p-8 rounded-3xl border border-white/10 hover:border-cyber-acid/40 transition-all flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-6">
               <span class="font-mono text-2xl font-black text-cyber-acid">01</span>
-              <span class="px-3 py-1 rounded-full border border-cyber-acid/30 bg-cyber-acid/10 font-mono text-[10px] text-cyber-acid">CORE AI</span>
+              <span
+                class="px-3 py-1 rounded-full border border-cyber-acid/30 bg-cyber-acid/10 font-mono text-[10px] text-cyber-acid">CORE
+                AI</span>
             </div>
             <h3 class="text-2xl font-bold text-white mb-2">AI / ML Core</h3>
             <p class="text-gray-400 text-xs font-mono mb-6">Statistical Modeling, Neural Networks & Machine Learning</p>
@@ -553,21 +708,24 @@
                   <span>Python</span>
                   <span class="text-cyber-acid">Advanced</span>
                 </div>
-                <p class="text-gray-400 text-xs">Primary language for ML modeling, data structures, automation, and API backends.</p>
+                <p class="text-gray-400 text-xs">Primary language for ML modeling, data structures, automation, and API
+                  backends.</p>
               </div>
               <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5">
                 <div class="flex justify-between text-xs font-mono text-white mb-1">
                   <span>Machine Learning</span>
                   <span class="text-cyber-acid">Advanced</span>
                 </div>
-                <p class="text-gray-400 text-xs">Supervised/unsupervised algorithms, regression, classification, clustering, metrics.</p>
+                <p class="text-gray-400 text-xs">Supervised/unsupervised algorithms, regression, classification,
+                  clustering, metrics.</p>
               </div>
               <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5">
                 <div class="flex justify-between text-xs font-mono text-white mb-1">
                   <span>Computer Vision</span>
                   <span class="text-cyber-acid">Proficient</span>
                 </div>
-                <p class="text-gray-400 text-xs">OpenCV, deep CNN architectures, medical imaging diagnostics, preprocessing.</p>
+                <p class="text-gray-400 text-xs">OpenCV, deep CNN architectures, medical imaging diagnostics,
+                  preprocessing.</p>
               </div>
             </div>
           </div>
@@ -581,11 +739,14 @@
         </div>
 
         <!-- 02: GenAI & RAG Systems -->
-        <div class="glass-panel p-8 rounded-3xl border border-white/10 hover:border-cyber-cyan/40 transition-all flex flex-col justify-between">
+        <div
+          class="glass-panel p-8 rounded-3xl border border-white/10 hover:border-cyber-cyan/40 transition-all flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-6">
               <span class="font-mono text-2xl font-black text-cyber-cyan">02</span>
-              <span class="px-3 py-1 rounded-full border border-cyber-cyan/30 bg-cyber-cyan/10 font-mono text-[10px] text-cyber-cyan">RAG ARCHITECT</span>
+              <span
+                class="px-3 py-1 rounded-full border border-cyber-cyan/30 bg-cyber-cyan/10 font-mono text-[10px] text-cyber-cyan">RAG
+                ARCHITECT</span>
             </div>
             <h3 class="text-2xl font-bold text-white mb-2">GenAI & RAG</h3>
             <p class="text-gray-400 text-xs font-mono mb-6">LLM Orchestration, Vector Stores & Autonomous Agents</p>
@@ -596,21 +757,24 @@
                   <span>RAG Architectures</span>
                   <span class="text-cyber-cyan">Advanced</span>
                 </div>
-                <p class="text-gray-400 text-xs">Retrieval-Augmented Generation, chunking, hybrid search, source citation.</p>
+                <p class="text-gray-400 text-xs">Retrieval-Augmented Generation, chunking, hybrid search, source
+                  citation.</p>
               </div>
               <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5">
                 <div class="flex justify-between text-xs font-mono text-white mb-1">
                   <span>Vector Databases</span>
                   <span class="text-cyber-cyan">Advanced</span>
                 </div>
-                <p class="text-gray-400 text-xs">ChromaDB, Pinecone, FAISS high-throughput semantic similarity querying.</p>
+                <p class="text-gray-400 text-xs">ChromaDB, Pinecone, FAISS high-throughput semantic similarity querying.
+                </p>
               </div>
               <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5">
                 <div class="flex justify-between text-xs font-mono text-white mb-1">
                   <span>Prompt Engineering</span>
                   <span class="text-cyber-cyan">Advanced</span>
                 </div>
-                <p class="text-gray-400 text-xs">Few-shot prompting, chain-of-thought reasoning, hallucination reduction.</p>
+                <p class="text-gray-400 text-xs">Few-shot prompting, chain-of-thought reasoning, hallucination
+                  reduction.</p>
               </div>
             </div>
           </div>
@@ -624,14 +788,18 @@
         </div>
 
         <!-- 03: Modern Web Engineering -->
-        <div class="glass-panel p-8 rounded-3xl border border-white/10 hover:border-cyber-blue/40 transition-all flex flex-col justify-between">
+        <div
+          class="glass-panel p-8 rounded-3xl border border-white/10 hover:border-cyber-blue/40 transition-all flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-6">
               <span class="font-mono text-2xl font-black text-cyber-blue">03</span>
-              <span class="px-3 py-1 rounded-full border border-cyber-blue/30 bg-cyber-blue/10 font-mono text-[10px] text-cyber-blue">FULL STACK</span>
+              <span
+                class="px-3 py-1 rounded-full border border-cyber-blue/30 bg-cyber-blue/10 font-mono text-[10px] text-cyber-blue">FULL
+                STACK</span>
             </div>
             <h3 class="text-2xl font-bold text-white mb-2">Web Engineering</h3>
-            <p class="text-gray-400 text-xs font-mono mb-6">High-Performance Interfaces, Responsive Architecture & UI/UX</p>
+            <p class="text-gray-400 text-xs font-mono mb-6">High-Performance Interfaces, Responsive Architecture & UI/UX
+            </p>
 
             <div class="space-y-4">
               <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5">
@@ -639,14 +807,16 @@
                   <span>Next.js & React</span>
                   <span class="text-cyber-blue">Advanced</span>
                 </div>
-                <p class="text-gray-400 text-xs">App Router, SSR, SSG, custom state hooks, and component composition.</p>
+                <p class="text-gray-400 text-xs">App Router, SSR, SSG, custom state hooks, and component composition.
+                </p>
               </div>
               <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5">
                 <div class="flex justify-between text-xs font-mono text-white mb-1">
                   <span>TypeScript</span>
                   <span class="text-cyber-blue">Advanced</span>
                 </div>
-                <p class="text-gray-400 text-xs">Strict typing, generic interfaces, compile-time safety, robust patterns.</p>
+                <p class="text-gray-400 text-xs">Strict typing, generic interfaces, compile-time safety, robust
+                  patterns.</p>
               </div>
               <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5">
                 <div class="flex justify-between text-xs font-mono text-white mb-1">
@@ -671,7 +841,8 @@
     <!-- 04: SELECTED WORK & PROJECT ARCHIVE SECTION -->
     <section id="projects" class="relative py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto z-10 border-t border-white/10">
       <div class="flex items-center gap-3 mb-4">
-        <span class="font-mono text-xs text-cyber-acid font-bold tracking-widest uppercase">04 // SELECTED SYSTEMS</span>
+        <span class="font-mono text-xs text-cyber-acid font-bold tracking-widest uppercase">04 // SELECTED
+          SYSTEMS</span>
         <div class="h-[1px] w-24 bg-gradient-to-r from-cyber-acid/40 to-transparent"></div>
       </div>
 
@@ -683,7 +854,8 @@
           </h2>
         </div>
         <p class="text-gray-400 text-sm max-w-md font-mono">
-          Flagship production architectures bridging machine intelligence with high-fidelity digital interfaces. Click any project for the deep architectural case study.
+          Flagship production architectures bridging machine intelligence with high-fidelity digital interfaces. Click
+          any project for the deep architectural case study.
         </p>
       </div>
 
@@ -694,9 +866,11 @@
     </section>
 
     <!-- 05: LEADERSHIP & EXPERIENCE SECTION -->
-    <section id="leadership" class="relative py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto z-10 border-t border-white/10">
+    <section id="leadership"
+      class="relative py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto z-10 border-t border-white/10">
       <div class="flex items-center gap-3 mb-4">
-        <span class="font-mono text-xs text-cyber-acid font-bold tracking-widest uppercase">05 // LEADERSHIP COMMAND</span>
+        <span class="font-mono text-xs text-cyber-acid font-bold tracking-widest uppercase">05 // LEADERSHIP
+          COMMAND</span>
         <div class="h-[1px] w-24 bg-gradient-to-r from-cyber-acid/40 to-transparent"></div>
       </div>
 
@@ -706,19 +880,23 @@
           <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyber-cyan to-cyber-acid">IN MOTION.</span>
         </h2>
         <p class="text-gray-400 text-sm max-w-lg mt-3 font-mono">
-          Organizing teams, coordinating academic symposiums, and steering competitive hackathons under intense velocity.
+          Organizing teams, coordinating academic symposiums, and steering competitive hackathons under intense
+          velocity.
         </p>
       </div>
 
       <!-- Command Center Network Graph -->
-      <div class="relative w-full h-[480px] sm:h-[540px] rounded-3xl border border-white/10 bg-[#080c10] overflow-hidden p-6 mb-12 flex items-center justify-center">
+      <div
+        class="relative w-full h-[480px] sm:h-[540px] rounded-3xl border border-white/10 bg-[#080c10] overflow-hidden p-6 mb-12 flex items-center justify-center">
         <!-- Circular Radial Radar -->
-        <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(0,242,254,0.06),transparent_50%)]"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(0,242,254,0.06),transparent_50%)]">
+        </div>
         <div class="absolute w-[360px] h-[360px] rounded-full border border-cyber-cyan/15 pulse-ring-anim"></div>
         <div class="absolute w-[240px] h-[240px] rounded-full border border-cyber-acid/15"></div>
 
         <!-- SVG Connection Lines -->
-        <svg class="absolute inset-0 w-full h-full pointer-events-none stroke-cyber-cyan/20 stroke-1 stroke-dasharray-[4,4]">
+        <svg
+          class="absolute inset-0 w-full h-full pointer-events-none stroke-cyber-cyan/20 stroke-1 stroke-dasharray-[4,4]">
           <line x1="50%" y1="50%" x2="22%" y2="24%" stroke="rgba(0,242,254,0.3)" />
           <line x1="50%" y1="50%" x2="78%" y2="24%" stroke="rgba(209,255,86,0.3)" />
           <line x1="50%" y1="50%" x2="22%" y2="76%" stroke="rgba(79,172,254,0.3)" />
@@ -726,15 +904,18 @@
         </svg>
 
         <!-- Center Lead Core -->
-        <div class="relative z-20 w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-gradient-to-br from-cyber-acid to-cyber-cyan p-[2px] shadow-[0_0_50px_rgba(209,255,86,0.35)]">
-          <div class="w-full h-full rounded-full bg-[#080c10] flex flex-col items-center justify-center text-center p-2">
+        <div
+          class="relative z-20 w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-gradient-to-br from-cyber-acid to-cyber-cyan p-[2px] shadow-[0_0_50px_rgba(209,255,86,0.35)]">
+          <div
+            class="w-full h-full rounded-full bg-[#080c10] flex flex-col items-center justify-center text-center p-2">
             <span class="font-mono text-xl sm:text-2xl font-black text-cyber-acid">NK</span>
             <span class="font-mono text-[9px] text-gray-300 font-bold uppercase tracking-wider">COMMAND</span>
           </div>
         </div>
 
         <!-- Node 1: Department Secretary (Top Left) -->
-        <div class="absolute top-[12%] sm:top-[16%] left-[6%] sm:left-[14%] z-20 glass-panel p-3 sm:p-4 rounded-2xl border border-cyber-cyan/30 max-w-[170px] sm:max-w-[210px] hover:scale-105 transition-transform">
+        <div
+          class="absolute top-[12%] sm:top-[16%] left-[6%] sm:left-[14%] z-20 glass-panel p-3 sm:p-4 rounded-2xl border border-cyber-cyan/30 max-w-[170px] sm:max-w-[210px] hover:scale-105 transition-transform">
           <div class="flex items-center gap-2 mb-1">
             <span class="w-2 h-2 rounded-full bg-cyber-cyan"></span>
             <span class="font-mono text-[10px] text-cyber-cyan font-bold tracking-widest uppercase">ROLE 01</span>
@@ -744,7 +925,8 @@
         </div>
 
         <!-- Node 2: 4+ Projects Led (Top Right) -->
-        <div class="absolute top-[12%] sm:top-[16%] right-[6%] sm:right-[14%] z-20 glass-panel p-3 sm:p-4 rounded-2xl border border-cyber-acid/30 max-w-[170px] sm:max-w-[210px] hover:scale-105 transition-transform">
+        <div
+          class="absolute top-[12%] sm:top-[16%] right-[6%] sm:right-[14%] z-20 glass-panel p-3 sm:p-4 rounded-2xl border border-cyber-acid/30 max-w-[170px] sm:max-w-[210px] hover:scale-105 transition-transform">
           <div class="flex items-center gap-2 mb-1">
             <span class="w-2 h-2 rounded-full bg-cyber-acid"></span>
             <span class="font-mono text-[10px] text-cyber-acid font-bold tracking-widest uppercase">DELIVERY</span>
@@ -754,7 +936,8 @@
         </div>
 
         <!-- Node 3: 5+ Hackathons Led (Bottom Left) -->
-        <div class="absolute bottom-[12%] sm:bottom-[16%] left-[6%] sm:left-[14%] z-20 glass-panel p-3 sm:p-4 rounded-2xl border border-cyber-blue/30 max-w-[170px] sm:max-w-[210px] hover:scale-105 transition-transform">
+        <div
+          class="absolute bottom-[12%] sm:bottom-[16%] left-[6%] sm:left-[14%] z-20 glass-panel p-3 sm:p-4 rounded-2xl border border-cyber-blue/30 max-w-[170px] sm:max-w-[210px] hover:scale-105 transition-transform">
           <div class="flex items-center gap-2 mb-1">
             <span class="w-2 h-2 rounded-full bg-cyber-blue"></span>
             <span class="font-mono text-[10px] text-cyber-blue font-bold tracking-widest uppercase">SPRINTS</span>
@@ -764,7 +947,8 @@
         </div>
 
         <!-- Node 4: Events Organiser (Bottom Right) -->
-        <div class="absolute bottom-[12%] sm:bottom-[16%] right-[6%] sm:right-[14%] z-20 glass-panel p-3 sm:p-4 rounded-2xl border border-cyber-purple/30 max-w-[170px] sm:max-w-[210px] hover:scale-105 transition-transform">
+        <div
+          class="absolute bottom-[12%] sm:bottom-[16%] right-[6%] sm:right-[14%] z-20 glass-panel p-3 sm:p-4 rounded-2xl border border-cyber-purple/30 max-w-[170px] sm:max-w-[210px] hover:scale-105 transition-transform">
           <div class="flex items-center gap-2 mb-1">
             <span class="w-2 h-2 rounded-full bg-cyber-purple"></span>
             <span class="font-mono text-[10px] text-cyber-purple font-bold tracking-widest uppercase">IMPACT</span>
@@ -775,57 +959,84 @@
       </div>
 
       <!-- 3D INTERACTIVE SHOWCASE & CREDENTIALS VAULT (STATICALLY EMBEDDED) -->
-      <div id="cf-widget" class="relative w-full max-w-4xl mx-auto rounded-3xl bg-[#070c12]/95 border border-cyber-cyan/30 shadow-[0_15px_50px_rgba(0,0,0,0.85)] backdrop-blur-2xl overflow-hidden flex flex-col font-sans mt-8 mb-4">
+      <div id="cf-widget"
+        class="relative w-full max-w-4xl mx-auto rounded-3xl bg-[#070c12]/95 border border-cyber-cyan/30 shadow-[0_15px_50px_rgba(0,0,0,0.85)] backdrop-blur-2xl overflow-hidden flex flex-col font-sans mt-8 mb-4">
         <!-- Header -->
         <div class="flex items-center justify-between px-5 py-3.5 bg-[#0a111a]/90 border-b border-white/10">
           <div class="flex items-center gap-2.5">
             <span class="w-2.5 h-2.5 rounded-full bg-cyber-acid animate-pulse"></span>
-            <span class="font-mono text-xs font-bold text-cyber-acid tracking-wider uppercase">3D SHOWCASE // VAULT</span>
-            <span class="font-mono text-[10px] text-cyber-cyan px-2 py-0.5 rounded bg-cyber-cyan/10 border border-cyber-cyan/30">12 CREDENTIALS</span>
+            <span class="font-mono text-xs font-bold text-cyber-acid tracking-wider uppercase">3D SHOWCASE //
+              VAULT</span>
+            <span
+              class="font-mono text-[10px] text-cyber-cyan px-2 py-0.5 rounded bg-cyber-cyan/10 border border-cyber-cyan/30">12
+              CREDENTIALS</span>
           </div>
           <div class="flex items-center gap-2">
-            <button id="cf-drawer-toggle" type="button" title="Show list of all subwidgets" class="p-2 rounded-lg bg-white/5 border border-white/10 text-gray-300 hover:text-white hover:bg-white/10 transition-colors flex items-center gap-1.5 font-mono text-xs">
-              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <button id="cf-drawer-toggle" type="button" title="Show list of all subwidgets"
+              class="p-2 rounded-lg bg-white/5 border border-white/10 text-gray-300 hover:text-white hover:bg-white/10 transition-colors flex items-center gap-1.5 font-mono text-xs">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
               <span>LIST VIEW</span>
             </button>
-            <button id="cf-expand-btn" type="button" title="Expand to fullscreen" class="p-2 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 hover:border-cyber-cyan/50 text-gray-300 hover:text-white transition-colors flex items-center gap-1.5 font-mono text-xs">
-              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
+            <button id="cf-expand-btn" type="button" title="Expand to fullscreen"
+              class="p-2 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 hover:border-cyber-cyan/50 text-gray-300 hover:text-white transition-colors flex items-center gap-1.5 font-mono text-xs">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4" />
+              </svg>
               <span>EXPAND</span>
             </button>
           </div>
         </div>
 
         <!-- Drawer Overlay -->
-        <div id="cf-drawer" class="hidden bg-[#05080c] border-b border-white/10 max-h-64 overflow-y-auto p-3 space-y-1.5 z-20">
+        <div id="cf-drawer"
+          class="hidden bg-[#05080c] border-b border-white/10 max-h-64 overflow-y-auto p-3 space-y-1.5 z-20">
           <div class="flex items-center justify-between px-1 pb-2 border-b border-white/5">
             <span class="font-mono text-xs text-gray-400 uppercase tracking-wider">ALL SHOWCASE ITEMS (12)</span>
-            <button id="cf-drawer-close" type="button" class="text-gray-400 hover:text-white text-xs px-2 py-0.5 rounded bg-white/5">✕ CLOSE</button>
+            <button id="cf-drawer-close" type="button"
+              class="text-gray-400 hover:text-white text-xs px-2 py-0.5 rounded bg-white/5">✕ CLOSE</button>
           </div>
           <div id="cf-drawer-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-2"></div>
         </div>
 
         <!-- 3D Stage -->
         <div class="p-4 sm:p-6 pb-4 flex flex-col items-center">
-          <div id="cf-stage" class="relative w-full h-[220px] flex items-center justify-center select-none" style="perspective: 1000px; transform-style: preserve-3d;"></div>
+          <div id="cf-stage" class="relative w-full h-[220px] flex items-center justify-center select-none"
+            style="perspective: 1000px; transform-style: preserve-3d;"></div>
 
           <!-- Controls -->
           <div class="w-full max-w-md mt-4 px-2 flex flex-col items-center gap-2.5">
             <div class="w-full h-1 bg-white/10 rounded-full overflow-hidden relative">
-              <div id="cf-progress-bar" class="h-full bg-gradient-to-r from-cyber-cyan via-cyber-acid to-cyber-acid w-0"></div>
+              <div id="cf-progress-bar"
+                class="h-full bg-gradient-to-r from-cyber-cyan via-cyber-acid to-cyber-acid w-0"></div>
             </div>
             <div class="w-full flex items-center justify-between gap-3 font-mono text-xs text-gray-400">
-              <button id="cf-prev-btn" type="button" aria-label="Previous photo" class="p-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 hover:border-cyber-cyan/50 text-gray-300 hover:text-white transition-colors">
-                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+              <button id="cf-prev-btn" type="button" aria-label="Previous photo"
+                class="p-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 hover:border-cyber-cyan/50 text-gray-300 hover:text-white transition-colors">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+                </svg>
               </button>
               <div class="flex items-center gap-2.5">
-                <button id="cf-play-btn" type="button" class="px-3 py-1.5 rounded-xl border text-xs font-mono flex items-center gap-1.5 transition-colors bg-cyber-acid/10 border-cyber-acid/40 text-cyber-acid">
-                  <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                <button id="cf-play-btn" type="button"
+                  class="px-3 py-1.5 rounded-xl border text-xs font-mono flex items-center gap-1.5 transition-colors bg-cyber-acid/10 border-cyber-acid/40 text-cyber-acid">
+                  <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24">
+                    <rect x="6" y="4" width="4" height="16" />
+                    <rect x="14" y="4" width="4" height="16" />
+                  </svg>
                   <span class="text-[10px]">AUTOPLAY</span>
                 </button>
-                <span id="cf-counter" class="text-xs text-gray-300 font-bold px-2.5 py-1 rounded bg-black/60 border border-white/10">01 / 11</span>
+                <span id="cf-counter"
+                  class="text-xs text-gray-300 font-bold px-2.5 py-1 rounded bg-black/60 border border-white/10">01 /
+                  11</span>
               </div>
-              <button id="cf-next-btn" type="button" aria-label="Next photo" class="p-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 hover:border-cyber-cyan/50 text-gray-300 hover:text-white transition-colors">
-                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              <button id="cf-next-btn" type="button" aria-label="Next photo"
+                class="p-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 hover:border-cyber-cyan/50 text-gray-300 hover:text-white transition-colors">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
               </button>
             </div>
           </div>
@@ -833,9 +1044,13 @@
           <!-- Footer Caption -->
           <div class="w-full mt-3 pt-3 border-t border-white/10 flex items-center justify-between text-xs font-mono">
             <span id="cf-active-title" class="text-gray-300 font-bold truncate max-w-[280px]">Nareshkumar A</span>
-            <button id="cf-open-active-btn" type="button" class="text-cyber-cyan hover:text-cyber-acid flex items-center gap-1.5 font-bold">
+            <button id="cf-open-active-btn" type="button"
+              class="text-cyber-cyan hover:text-cyber-acid flex items-center gap-1.5 font-bold">
               <span>INSPECT</span>
-              <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+              </svg>
             </button>
           </div>
         </div>
@@ -855,12 +1070,14 @@
           <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyber-acid to-cyber-cyan">TERMINAL.</span>
         </h2>
         <p class="text-gray-400 text-sm max-w-lg mt-3 font-mono">
-          Simulate shell executions, inspect neural weights, query project metadata, and run threat diagnostics directly.
+          Simulate shell executions, inspect neural weights, query project metadata, and run threat diagnostics
+          directly.
         </p>
       </div>
 
       <!-- Terminal Window Component -->
-      <div class="w-full max-w-4xl mx-auto rounded-2xl border border-white/15 bg-[#080c10] shadow-2xl overflow-hidden font-mono">
+      <div
+        class="w-full max-w-4xl mx-auto rounded-2xl border border-white/15 bg-[#080c10] shadow-2xl overflow-hidden font-mono">
         <!-- Title Bar -->
         <div class="px-5 py-3.5 border-b border-white/10 bg-[#0c1219] flex items-center justify-between">
           <div class="flex items-center gap-2">
@@ -877,16 +1094,29 @@
 
         <!-- Terminal Quick Action Buttons -->
         <div class="px-5 py-2.5 bg-[#0a0f15] border-b border-white/5 flex flex-wrap gap-2 text-xs">
-          <button class="terminal-quick-btn px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-cyber-cyan hover:bg-cyber-cyan/10 hover:border-cyber-cyan transition-colors" data-cmd="initialize_ai()">initialize_ai()</button>
-          <button class="terminal-quick-btn px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-cyber-acid hover:bg-cyber-acid/10 hover:border-cyber-acid transition-colors" data-cmd="load_projects()">load_projects()</button>
-          <button class="terminal-quick-btn px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-cyber-blue hover:bg-cyber-blue/10 hover:border-cyber-blue transition-colors" data-cmd="analyze_skills()">analyze_skills()</button>
-          <button class="terminal-quick-btn px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-cyber-purple hover:bg-cyber-purple/10 hover:border-cyber-purple transition-colors" data-cmd="leadership_mode.activate()">leadership_mode.activate()</button>
-          <button class="terminal-quick-btn px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-yellow-400 hover:bg-yellow-400/10 hover:border-yellow-400 transition-colors" data-cmd="security_scan()">security_scan()</button>
-          <button class="terminal-quick-btn px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-gray-400 hover:text-white transition-colors" data-cmd="clear">clear</button>
+          <button
+            class="terminal-quick-btn px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-cyber-cyan hover:bg-cyber-cyan/10 hover:border-cyber-cyan transition-colors"
+            data-cmd="initialize_ai()">initialize_ai()</button>
+          <button
+            class="terminal-quick-btn px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-cyber-acid hover:bg-cyber-acid/10 hover:border-cyber-acid transition-colors"
+            data-cmd="load_projects()">load_projects()</button>
+          <button
+            class="terminal-quick-btn px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-cyber-blue hover:bg-cyber-blue/10 hover:border-cyber-blue transition-colors"
+            data-cmd="analyze_skills()">analyze_skills()</button>
+          <button
+            class="terminal-quick-btn px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-cyber-purple hover:bg-cyber-purple/10 hover:border-cyber-purple transition-colors"
+            data-cmd="leadership_mode.activate()">leadership_mode.activate()</button>
+          <button
+            class="terminal-quick-btn px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-yellow-400 hover:bg-yellow-400/10 hover:border-yellow-400 transition-colors"
+            data-cmd="security_scan()">security_scan()</button>
+          <button
+            class="terminal-quick-btn px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-gray-400 hover:text-white transition-colors"
+            data-cmd="clear">clear</button>
         </div>
 
         <!-- Terminal Log Output Area -->
-        <div id="terminal-body" class="p-6 text-xs sm:text-sm text-gray-300 space-y-3 min-h-[300px] max-h-[420px] overflow-y-auto leading-relaxed">
+        <div id="terminal-body"
+          class="p-6 text-xs sm:text-sm text-gray-300 space-y-3 min-h-[300px] max-h-[420px] overflow-y-auto leading-relaxed">
           <div class="text-cyber-acid">⚡ System online. Welcome to Nareshkumar AI Terminal shell.</div>
           <div class="text-gray-400">Type a command below or click any of the shortcut buttons above. Try 'help'.</div>
         </div>
@@ -894,8 +1124,11 @@
         <!-- Terminal Input Prompt -->
         <form id="terminal-form" class="px-5 py-3 border-t border-white/10 bg-[#090e15] flex items-center gap-3">
           <span class="text-cyber-acid font-bold">›</span>
-          <input type="text" id="terminal-input" placeholder="Type a command (e.g. initialize_ai(), whoami, help)..." class="w-full bg-transparent text-sm text-white focus:outline-none placeholder-gray-600" autocomplete="off" />
-          <button type="submit" class="px-3 py-1 rounded bg-cyber-acid text-black font-bold text-xs hover:opacity-90">RUN</button>
+          <input type="text" id="terminal-input" placeholder="Type a command (e.g. initialize_ai(), whoami, help)..."
+            class="w-full bg-transparent text-sm text-white focus:outline-none placeholder-gray-600"
+            autocomplete="off" />
+          <button type="submit"
+            class="px-3 py-1 rounded bg-cyber-acid text-black font-bold text-xs hover:opacity-90">RUN</button>
         </form>
       </div>
     </section>
@@ -903,7 +1136,8 @@
     <!-- 07: CONTACT SECTION -->
     <section id="contact" class="relative py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto z-10 border-t border-white/10">
       <div class="flex items-center gap-3 mb-4">
-        <span class="font-mono text-xs text-cyber-acid font-bold tracking-widest uppercase">07 // INITIATE CONTACT</span>
+        <span class="font-mono text-xs text-cyber-acid font-bold tracking-widest uppercase">07 // INITIATE
+          CONTACT</span>
         <div class="h-[1px] w-24 bg-gradient-to-r from-cyber-acid/40 to-transparent"></div>
       </div>
 
@@ -917,7 +1151,8 @@
             </span>
           </h2>
           <p class="text-gray-300 text-base leading-relaxed mb-8 max-w-md">
-            Whether you have a breakthrough project in mind, an engineering role, or want to collaborate on AI and modern web architectures, my inbox is open.
+            Whether you have a breakthrough project in mind, an engineering role, or want to collaborate on AI and
+            modern web architectures, my inbox is open.
           </p>
 
           <!-- Contact Cards -->
@@ -925,8 +1160,10 @@
             <div class="p-4 rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur-md">
               <div class="text-[10px] text-gray-400 mb-1">EMAIL TRANSMISSION:</div>
               <div class="flex items-center justify-between gap-2 mt-1">
-                <a href="mailto:nk6404250@gmail.com" class="text-cyber-cyan font-bold break-all hover:underline">nk6404250@gmail.com</a>
-                <button id="copy-email-btn" class="px-3 py-1.5 rounded-lg border border-cyber-cyan/30 bg-cyber-cyan/10 text-cyber-cyan hover:bg-cyber-cyan hover:text-black transition-all shrink-0">
+                <a href="mailto:nk6404250@gmail.com"
+                  class="text-cyber-cyan font-bold break-all hover:underline">nk6404250@gmail.com</a>
+                <button id="copy-email-btn"
+                  class="px-3 py-1.5 rounded-lg border border-cyber-cyan/30 bg-cyber-cyan/10 text-cyber-cyan hover:bg-cyber-cyan hover:text-black transition-all shrink-0">
                   <span id="copy-btn-text">COPY</span>
                 </button>
               </div>
@@ -949,10 +1186,12 @@
 
           <!-- Social Links -->
           <div class="flex items-center gap-4">
-            <a href="https://github.com/nareshkuar" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-5 py-3 rounded-xl border border-white/10 bg-white/5 font-mono text-xs text-white hover:border-cyber-acid hover:text-cyber-acid transition-all">
+            <a href="https://github.com/nareshkuar" target="_blank" rel="noopener noreferrer"
+              class="flex items-center gap-2 px-5 py-3 rounded-xl border border-white/10 bg-white/5 font-mono text-xs text-white hover:border-cyber-acid hover:text-cyber-acid transition-all">
               <span>GITHUB ↗</span>
             </a>
-            <a href="https://linkedin.com/in/nareshkuar" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-5 py-3 rounded-xl border border-white/10 bg-white/5 font-mono text-xs text-white hover:border-cyber-cyan hover:text-cyber-cyan transition-all">
+            <a href="https://linkedin.com/in/nareshkuar" target="_blank" rel="noopener noreferrer"
+              class="flex items-center gap-2 px-5 py-3 rounded-xl border border-white/10 bg-white/5 font-mono text-xs text-white hover:border-cyber-cyan hover:text-cyber-cyan transition-all">
               <span>LINKEDIN ↗</span>
             </a>
           </div>
@@ -962,18 +1201,26 @@
         <div class="lg:col-span-6 w-full glass-panel p-8 rounded-3xl border border-white/10">
           <form id="contact-form" class="space-y-5">
             <div>
-              <label class="block font-mono text-xs text-gray-300 uppercase tracking-wider mb-2" for="user-name">Your Name</label>
-              <input type="text" id="user-name" required placeholder="Dr. Alex Rivera" class="w-full px-4 py-3 rounded-xl bg-[#080c10] border border-white/10 text-white placeholder-gray-600 focus:outline-none focus:border-cyber-acid transition-colors font-sans text-sm" />
+              <label class="block font-mono text-xs text-gray-300 uppercase tracking-wider mb-2" for="user-name">Your
+                Name</label>
+              <input type="text" id="user-name" required placeholder="Dr. Alex Rivera"
+                class="w-full px-4 py-3 rounded-xl bg-[#080c10] border border-white/10 text-white placeholder-gray-600 focus:outline-none focus:border-cyber-acid transition-colors font-sans text-sm" />
             </div>
             <div>
-              <label class="block font-mono text-xs text-gray-300 uppercase tracking-wider mb-2" for="user-email">Email Address</label>
-              <input type="email" id="user-email" required placeholder="alex@company.com" class="w-full px-4 py-3 rounded-xl bg-[#080c10] border border-white/10 text-white placeholder-gray-600 focus:outline-none focus:border-cyber-cyan transition-colors font-sans text-sm" />
+              <label class="block font-mono text-xs text-gray-300 uppercase tracking-wider mb-2" for="user-email">Email
+                Address</label>
+              <input type="email" id="user-email" required placeholder="alex@company.com"
+                class="w-full px-4 py-3 rounded-xl bg-[#080c10] border border-white/10 text-white placeholder-gray-600 focus:outline-none focus:border-cyber-cyan transition-colors font-sans text-sm" />
             </div>
             <div>
-              <label class="block font-mono text-xs text-gray-300 uppercase tracking-wider mb-2" for="user-message">Mission Brief / Message</label>
-              <textarea id="user-message" rows="4" required placeholder="Tell me about your project, timeline, or engineering opportunity..." class="w-full px-4 py-3 rounded-xl bg-[#080c10] border border-white/10 text-white placeholder-gray-600 focus:outline-none focus:border-cyber-acid transition-colors font-sans text-sm"></textarea>
+              <label class="block font-mono text-xs text-gray-300 uppercase tracking-wider mb-2"
+                for="user-message">Mission Brief / Message</label>
+              <textarea id="user-message" rows="4" required
+                placeholder="Tell me about your project, timeline, or engineering opportunity..."
+                class="w-full px-4 py-3 rounded-xl bg-[#080c10] border border-white/10 text-white placeholder-gray-600 focus:outline-none focus:border-cyber-acid transition-colors font-sans text-sm"></textarea>
             </div>
-            <button type="submit" id="contact-submit-btn" class="w-full py-4 rounded-xl bg-gradient-to-r from-cyber-acid to-cyber-cyan text-black font-mono font-black text-sm tracking-wider uppercase shadow-lg shadow-cyber-acid/20 hover:opacity-95 transition-all">
+            <button type="submit" id="contact-submit-btn"
+              class="w-full py-4 rounded-xl bg-gradient-to-r from-cyber-acid to-cyber-cyan text-black font-mono font-black text-sm tracking-wider uppercase shadow-lg shadow-cyber-acid/20 hover:opacity-95 transition-all">
               TRANSMIT MESSAGE ↗
             </button>
             <div id="form-feedback" class="hidden font-mono text-xs text-center py-2"></div>
@@ -986,7 +1233,8 @@
 
   <!-- FOOTER -->
   <footer class="relative z-10 border-t border-white/10 py-12 px-4 sm:px-6 lg:px-8 bg-[#05070a]">
-    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6 font-mono text-xs text-gray-400">
+    <div
+      class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6 font-mono text-xs text-gray-400">
       <div class="flex items-center gap-3">
         <span class="font-black text-white text-sm">NK</span>
         <span>•</span>
@@ -1002,10 +1250,15 @@
   </footer>
 
   <!-- 08: CASE STUDY DEEP DIVE MODAL -->
-  <div id="project-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 bg-black/80 backdrop-blur-xl transition-all" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-3xl border border-cyber-cyan/30 bg-[#090e15] shadow-2xl p-6 sm:p-10 font-sans text-left">
+  <div id="project-modal"
+    class="fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 bg-black/80 backdrop-blur-xl transition-all"
+    role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div
+      class="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-3xl border border-cyber-cyan/30 bg-[#090e15] shadow-2xl p-6 sm:p-10 font-sans text-left">
       <!-- Close Button -->
-      <button id="modal-close-btn" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/10 transition-all" aria-label="Close modal">
+      <button id="modal-close-btn"
+        class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/10 transition-all"
+        aria-label="Close modal">
         ✕
       </button>
 
@@ -1052,7 +1305,9 @@
       <div class="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
         <div id="modal-tags" class="flex flex-wrap gap-1.5"></div>
         <div class="flex items-center gap-3">
-          <a id="modal-github-link" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-white/10 font-mono text-xs text-white hover:bg-cyber-cyan hover:text-black transition-all">VIEW CODE ↗</a>
+          <a id="modal-github-link" href="#" target="_blank" rel="noopener noreferrer"
+            class="px-4 py-2 rounded-xl bg-white/10 font-mono text-xs text-white hover:bg-cyber-cyan hover:text-black transition-all">VIEW
+            CODE ↗</a>
         </div>
       </div>
     </div>
@@ -1265,7 +1520,7 @@
       const stepsContainer = document.getElementById('modal-steps');
       stepsContainer.innerHTML = p.architectureSteps.map((s, i) => `
         <div class="flex items-start gap-3 p-2 rounded-lg bg-white/[0.02]">
-          <span class="font-mono text-xs font-bold text-cyber-acid">0${i+1}</span>
+          <span class="font-mono text-xs font-bold text-cyber-acid">0${i + 1}</span>
           <span class="text-xs text-gray-300">${s}</span>
         </div>
       `).join('');
@@ -1798,10 +2053,10 @@ AI Engineering • AI-Driven Security • Machine Learning • Ethical Hacking �
     document.getElementById('cf-play-btn')?.addEventListener('click', () => {
       cfIsPlaying = !cfIsPlaying;
       if (cfPlayBtn) {
-        cfPlayBtn.innerHTML = cfIsPlaying 
+        cfPlayBtn.innerHTML = cfIsPlaying
           ? '<svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg><span class="text-[10px]">AUTOPLAY</span>'
           : '<svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg><span class="text-[10px]">PLAY</span>';
-        cfPlayBtn.className = cfIsPlaying 
+        cfPlayBtn.className = cfIsPlaying
           ? 'p-1.5 rounded-lg border text-xs font-mono flex items-center gap-1.5 transition-colors bg-cyber-acid/10 border-cyber-acid/40 text-cyber-acid'
           : 'p-1.5 rounded-lg border text-xs font-mono flex items-center gap-1.5 transition-colors bg-white/5 border-white/10 text-gray-400 hover:text-white';
       }
@@ -1879,19 +2134,26 @@ AI Engineering • AI-Driven Security • Machine Learning • Ethical Hacking �
   </script>
 
   <!-- Fullscreen Coverflow Detail Modal -->
-  <div id="cf-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-black/90 backdrop-blur-2xl">
-    <div class="relative w-full max-w-3xl rounded-2xl bg-[#080d14] border border-cyber-cyan/40 p-6 shadow-2xl flex flex-col items-center">
-      <button id="cf-modal-close" class="absolute top-4 right-4 p-2 rounded-lg bg-white/5 hover:bg-white/10 text-gray-400 hover:text-white transition-colors">
-        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+  <div id="cf-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-black/90 backdrop-blur-2xl">
+    <div
+      class="relative w-full max-w-3xl rounded-2xl bg-[#080d14] border border-cyber-cyan/40 p-6 shadow-2xl flex flex-col items-center">
+      <button id="cf-modal-close"
+        class="absolute top-4 right-4 p-2 rounded-lg bg-white/5 hover:bg-white/10 text-gray-400 hover:text-white transition-colors">
+        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
       </button>
       <span id="cf-modal-cat" class="font-mono text-xs font-bold px-3 py-1 rounded-full border mb-3">CATEGORY</span>
       <h3 id="cf-modal-title" class="text-xl sm:text-2xl font-black text-white text-center">TITLE</h3>
       <p id="cf-modal-subtitle" class="font-mono text-xs text-cyber-cyan text-center mt-1">SUBTITLE</p>
-      <div class="relative w-full max-w-lg aspect-video rounded-xl overflow-hidden border border-white/10 my-4 bg-black flex items-center justify-center">
+      <div
+        class="relative w-full max-w-lg aspect-video rounded-xl overflow-hidden border border-white/10 my-4 bg-black flex items-center justify-center">
         <img id="cf-modal-img" src="" alt="" class="w-full h-full object-contain">
       </div>
       <p id="cf-modal-desc" class="text-sm text-gray-300 text-center max-w-md"></p>
     </div>
   </div>
 </body>
+
 </html>

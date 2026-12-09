@@ -1,0 +1,77 @@
+NARESHKUMAR A
+B.Tech – Artificial Intelligence & Data Science | AI Engineering & AI-Driven Security
+Phone: +91 9363728989 | Email: nk6404250@gmail.com | Coimbatore, TN
+LinkedIn: https://linkedin.com/in/nareshkuar | GitHub: https://github.com/nareshkuar
+
+=======================================================================
+PROFESSIONAL SUMMARY
+=======================================================================
+AI & Data Science student passionate about modern AI and Innovation.
+Exploring Generative AI, ML, RAG, AI Agents, and Cybersecurity to build intelligent solutions for real-world challenges.
+
+=======================================================================
+EDUCATION
+=======================================================================
+B.Tech – Artificial Intelligence and Data Science | 2024–2028 (Ongoing)
+Kathir College of Engineering, Coimbatore, Tamil Nadu
+• CGPA: 8.09 — 4 semesters completed
+• Active in hackathons, technical events, and project-based learning
+
+=======================================================================
+TECHNICAL SKILLS
+=======================================================================
+Python, Machine Learning, Deep Learning, NLP, LLMs, RAG, MCP, AI Agents,
+TensorFlow, Git/GitHub, Supabase, Cybersecurity, SQL/DBMS, Flask, HTML/CSS/JS
+
+=======================================================================
+PROJECTS
+=======================================================================
+1. Consistency Tracker (2026)
+   Academic Project | Python, Flask, HTML, CSS, JavaScript, Database
+   • Developed a productivity and habit-tracking web application to help users maintain daily consistency and monitor activity streaks.
+   • Implemented task scheduling, progress tracking, streak management, and reminder features to encourage regular habits and improve productivity.
+
+2. Phishing Website Identification Using Machine Learning (2025)
+   Mini Project | Python, Machine Learning, URL Feature Extraction
+   • Classified phishing websites using URL feature analysis and ML-based detection achieving high precision in identifying malicious pages.
+
+3. Crime Details Store – DBMS Project (2026)
+   Academic Project | SQL, DBMS, Database Design, Python
+   • Designed a normalized relational database with SQL-based queries to store, retrieve, and report crime case details including suspects, victims, and case status.
+
+4. Department Knowledge Assistant – RAG-Based Chatbot (2026)
+   Solo Academic Project | Python, RAG, LLM, Vector Database, NLP
+   • Built a Retrieval-Augmented Generation (RAG) chatbot to answer student queries on department syllabus, faculty, and academic resources.
+   • Designed the document embedding and retrieval pipeline independently, integrating an LLM with a vector database for accurate, context-aware responses.
+
+=======================================================================
+INTERNSHIP
+=======================================================================
+Python & Cyber Security Intern (20 May 2026 – 20 June 2026)
+One-Month Internship | Python, Cyber Security
+• Completed a one-month internship focused on Python programming and cyber security fundamentals, including threat analysis and secure coding practices.
+
+=======================================================================
+CERTIFICATIONS
+=======================================================================
+• AI Fluency: Framework & Foundations (Anthropic)
+• Cyber Security Fundamentals – Course 1 (Completed)
+• Cyber Security Fundamentals – Course 2 (Completed)
+• AI Agent (IBM) — Batch 1
+• AI Fundamental (IBM) – Batch 2
+• Network security analysis – Course 1 (Completed)
+
+=======================================================================
+HACKATHONS & COMPETITIONS
+=======================================================================
+AI-Based Voice-Controlled Food Ordering System (2025)
+Hackathon Project | Google Gemini API, Python, Speech-to-Text, TTS, NLP
+• Developed a bilingual (Tamil & English) voice AI agent using Gemini for intent recognition and food item extraction from spoken commands.
+• Designed conversational ordering flow with menu suggestions, confirmation, and accessibility-focused smart processing.
+• Participated in multiple inter-college hackathons, building working prototypes under time pressure and presenting to technical panels.
+• Demonstrated skills in rapid prototyping, collaborative development, and AI integration in competitive environments.
+
+=======================================================================
+AREAS OF INTEREST
+=======================================================================
+AI Engineering • AI-Driven Security • Machine Learning • Ethical Hacking • AI Application Development • AI Automation
