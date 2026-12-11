@@ -1,11 +1,12 @@
 "use client";
 
 import React, { useState } from "react";
-import { motion } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
 import { ArrowDown, ArrowUpRight, Download, Cpu, User, ShieldCheck, GraduationCap } from "lucide-react";
 
 export default function HeroSection() {
   const [downloadingResume, setDownloadingResume] = useState(false);
+  const [isResumeVisible, setIsResumeVisible] = useState(false);
 
   const handleResumeDownload = () => {
     setDownloadingResume(true);
@@ -188,21 +189,37 @@ AI Engineering • AI-Driven Security • Machine Learning • Ethical Hacking �
               <ArrowUpRight className="w-4 h-4 text-cyber-cyan" />
             </a>
 
-            <a
-              href="/resume_new.png"
-              target="_blank"
-              rel="noopener noreferrer"
+            <button
+              type="button"
+              onClick={() => setIsResumeVisible((visible) => !visible)}
+              aria-expanded={isResumeVisible}
+              aria-controls="resume-preview"
               data-cursor="RESUME"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white/[0.03] hover:bg-white/[0.08] border border-white/10 hover:border-white/20 text-gray-300 hover:text-white font-mono text-xs transition-colors"
             >
               <Download className="w-4 h-4 text-cyber-acid" />
-              <span>View Resume</span>
-            </a>
-            {/* Inline preview of the resume image */}
-            <div className="mt-4 w-full max-w-2xl mx-auto">
-              <img src="/resume_new.png" alt="Resume" className="w-full h-auto rounded-lg shadow-lg" />
-            </div>
+              <span>{isResumeVisible ? "Hide Resume" : "View Resume"}</span>
+            </button>
           </motion.div>
+
+          <AnimatePresence initial={false}>
+            {isResumeVisible && (
+              <motion.div
+                id="resume-preview"
+                initial={{ opacity: 0, height: 0, y: -12 }}
+                animate={{ opacity: 1, height: "auto", y: 0 }}
+                exit={{ opacity: 0, height: 0, y: -12 }}
+                transition={{ duration: 0.25 }}
+                className="w-full max-w-2xl overflow-hidden"
+              >
+                <img
+                  src="/resume_new.png"
+                  alt="Nareshkumar A resume"
+                  className="w-full h-auto rounded-lg border border-white/10 shadow-lg"
+                />
+              </motion.div>
+            )}
+          </AnimatePresence>
 
           {/* Micro Credentials Strip */}
           <motion.div
